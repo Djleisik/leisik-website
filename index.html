@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leisik – DJ uit Limburg | Tech house &amp; deep tech</title>
+<meta name="description" content="Leisik is een DJ uit Zonhoven, Limburg. Tech house, deep tech en house. Shows, foto's en boekingen voor clubs, fuiven en open air.">
+<link rel="canonical" href="https://www.leisik.be/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#eef4f9">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Leisik">
+<meta property="og:title" content="Leisik – DJ uit Limburg">
+<meta property="og:description" content="Tech house en deep tech uit Zonhoven. Shows, foto's en boekingen.">
+<meta property="og:url" content="https://www.leisik.be/">
+<meta property="og:image" content="https://www.leisik.be/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="nl_BE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Leisik – DJ uit Limburg">
+<meta name="twitter:description" content="Tech house en deep tech uit Zonhoven. Shows, foto's en boekingen.">
+<meta name="twitter:image" content="https://www.leisik.be/img/og.jpg">
+<script type="application/ld+json" id="ld-artist">{"@context": "https://schema.org", "@type": "MusicGroup", "name": "Leisik", "alternateName": "Dj Leisik", "description": "DJ uit Zonhoven, Limburg. Draait tech house, deep tech en house.", "genre": ["Tech house", "Deep tech", "House"], "url": "https://www.leisik.be/", "image": "https://www.leisik.be/img/og.jpg", "email": "dj.leisik@gmail.com", "foundingLocation": {"@type": "Place", "name": "Zonhoven, Limburg, België"}, "sameAs": ["https://www.instagram.com/djleisik/", "https://soundcloud.com/djleisik", "https://vi.be/platform/Leisik"]}</script>
+<script type="application/ld+json" id="ld-events">[{"@context": "https://schema.org", "@type": "MusicEvent", "name": "After Blokparty Winter Edition", "startDate": "2026-12-16T21:00:00+01:00", "endDate": "2026-12-17T03:00:00+01:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Garage 26", "address": {"@type": "PostalAddress", "streetAddress": "Europalaan 26", "postalCode": "3600", "addressLocality": "Genk", "addressCountry": "BE"}}, "performer": {"@type": "MusicGroup", "name": "Leisik", "url": "https://www.leisik.be/"}, "offers": {"@type": "Offer", "url": "https://shop.weeztix.com/1dba8174-582e-11f1-8e27-d65b0659bc31", "price": "8.00", "priceCurrency": "EUR", "availability": "https://schema.org/InStock"}}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE a summer open-air poster with one person on it; loud, warm, confident; booking info always one tap away
+   IDEA an artist page like the ones working house DJs use: full-bleed photo, name set huge, white and black, green only as a small accent
+   PICTURE the tower shot with the sky replaced by deep green, LEISIK in heavy type behind him, a plain next-show label
+   COLOUR deep green, warm off-white, black
+   TYPE Schibsted Grotesk 900 for the name, same family for text
+   LAYOUT hero poster, shows, photo wall, about beside the mixer shot, blue booking block; phone: name, photo, info stacked */
+:root{--acc:#1d6b47;--sky:#1d6b47;--sky2:#1d6b47;--lite:#f1f1ee;--sun:#ffd400;--ink:#111;--white:#fff;--grey:#777;--soft:#efefef}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;color-scheme:light}
+body{margin:0;background:var(--white);color:var(--ink);font:400 16px/1.5 "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+p,ul,h1,h2,h3{margin:0;padding:0}
+ul{list-style:none}
+.px{padding-left:max(3vw,16px);padding-right:max(3vw,16px)}
+.dela{font-family:Unbounded,"Schibsted Grotesk",sans-serif;font-weight:500;letter-spacing:-.04em}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* ---------- hero ---------- */
+.hero{background:#fff}
+.art{display:grid;grid-template-columns:minmax(0,1fr);height:100svh;min-height:660px;max-height:1000px}
+.left{display:flex;flex-direction:column;justify-content:space-between;padding-bottom:max(1.6vw,14px)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:64px;font-weight:500;font-size:15px}
+.nav ul{display:flex;gap:clamp(18px,2.4vw,34px)}
+.nav ul a{background:#fff;padding:5px 9px;border-radius:3px;border:1.5px solid transparent}
+.nav ul a:hover{border-color:var(--ink)}
+.nav ul{gap:clamp(4px,1vw,12px)!important}
+.nav .tag{font-size:14px;color:#555}
+.mid{max-width:460px}
+.intro{font-size:clamp(18px,1.6vw,22px);font-weight:500;line-height:1.35}
+.intro b{font-weight:700}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:3px;font:700 15px "Schibsted Grotesk",sans-serif;border:1.5px solid var(--ink);white-space:nowrap;cursor:pointer;background:none;color:var(--ink);transition:background .2s,color .2s,border-color .2s}
+.btn.blk{background:var(--ink);color:#fff}
+.btn:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn svg{width:13px;height:13px}
+.stamp{display:inline-grid;gap:4px;margin-top:36px;padding-top:14px;border-top:1.5px solid var(--ink);min-width:260px}
+.stamp small{font:500 13px "Schibsted Grotesk",sans-serif;color:#555;display:flex;align-items:center;gap:8px}
+.stamp span{font:600 17px "Schibsted Grotesk",sans-serif}
+.stamp b{font:600 16px Unbounded,sans-serif;margin-right:6px}
+.stamp:hover span{color:var(--acc)}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.name{font-size:clamp(80px,21vw,400px);line-height:.85;margin-left:-.04em;letter-spacing:-.05em}
+.art{position:relative}
+.nav,.mid{position:relative;z-index:3}
+.name{position:relative;z-index:1}
+.hpic.sky{z-index:0}
+.skyfill{position:absolute;z-index:0;top:0;bottom:0;right:0;width:62%;background:radial-gradient(ellipse 75% 90% at 100% 42%,#1a659b 0,#1a659b 40%,rgba(26,101,155,.6) 62%,rgba(26,101,155,.2) 82%,rgba(26,101,155,0) 100%);-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 12%);mask-image:linear-gradient(0deg,transparent 0,#000 12%)}
+.hpic{margin:0;position:absolute;z-index:2;right:0;top:0;bottom:0;width:46%;pointer-events:none}
+.hpic img{position:absolute;right:0;bottom:0;height:100%;width:auto;max-width:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.15) 25%,rgba(0,0,0,.55) 45%,#000 68%),linear-gradient(0deg,transparent 0,rgba(0,0,0,.5) 12%,#000 26%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.15) 25%,rgba(0,0,0,.55) 45%,#000 68%),linear-gradient(0deg,transparent 0,rgba(0,0,0,.5) 12%,#000 26%);mask-composite:intersect}
+
+/* ---------- shows ---------- */
+.sec{padding-top:clamp(72px,9vw,130px);padding-bottom:clamp(72px,9vw,130px)}
+.shead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 16px;margin-bottom:36px}
+.shead h2{font-size:clamp(44px,6vw,92px);line-height:.92}
+.shead span{color:var(--grey);font-size:14px}
+.next{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(16px,3vw,48px);align-items:center;background:linear-gradient(90deg,#fff 0,#eaf1f7 55%,#cfe0ee 100%);border:1px solid #e3eaf1;border-radius:4px;padding:clamp(20px,3vw,36px)}
+.next .d{font-size:clamp(56px,7vw,110px);line-height:.85;color:var(--ink)}
+.next .d small{display:block;font:600 14px "Schibsted Grotesk",sans-serif;margin-top:10px;text-transform:none;letter-spacing:0;color:var(--ink)}
+.next h3{font:500 clamp(22px,2.4vw,36px)/1.1 Unbounded,sans-serif;letter-spacing:-.03em}
+.next p{margin-top:8px;font-weight:500}
+.past{margin-top:28px}
+.past li{display:flex;justify-content:space-between;gap:16px;padding:16px 4px;border-bottom:1px solid #ddd;font-size:clamp(17px,1.5vw,20px);font-weight:500}
+.past li:first-child{border-top:1px solid #ddd}
+.past li span{color:var(--grey);font-weight:400;font-size:15px;white-space:nowrap}
+.past .k{color:var(--grey);font-size:14px;margin-bottom:8px}
+
+/* ---------- photo wall ---------- */
+.wall{background:#fff;color:var(--ink);position:relative;overflow:hidden}
+.wall>*{position:relative;z-index:1}
+.wall .shead span{color:#555}
+.grid{display:flex;justify-content:center;align-items:center;padding:30px 0 50px}
+
+.ph{padding:0;border:0;background:#e9e9e6;cursor:zoom-in;overflow:hidden;display:block;border-radius:4px}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.ph:hover img{transform:scale(1.04)}
+.grid .ph{position:relative;flex:0 0 auto;width:clamp(180px,19vw,300px);aspect-ratio:3/4;background:#fff;padding:10px 10px 30px;border-radius:3px;box-shadow:0 2px 4px rgba(0,0,0,.08),0 18px 40px -12px rgba(16,40,68,.35);margin:0 -28px;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.grid .ph img{border-radius:1px;object-position:50% 30%}
+.grid .ph:nth-child(1){transform:rotate(-7deg) translateY(18px);z-index:1}
+.grid .ph:nth-child(2){transform:rotate(-3deg) translateY(-6px);z-index:2}
+.grid .ph:nth-child(3){transform:rotate(1deg) translateY(-18px) scale(1.06);z-index:4}
+.grid .ph:nth-child(4){transform:rotate(4deg) translateY(-4px);z-index:3}
+.grid .ph:nth-child(5){transform:rotate(8deg) translateY(20px);z-index:2}
+.grid .ph:hover,.grid .ph:focus-visible{transform:rotate(0) translateY(-28px) scale(1.1);z-index:10;box-shadow:0 4px 8px rgba(0,0,0,.1),0 30px 60px -12px rgba(16,40,68,.45)}
+.grid .ph:hover img{transform:none}
+.grid .cap{position:absolute;left:12px;right:12px;bottom:9px;font:500 12px "Schibsted Grotesk",sans-serif;color:#555;text-align:left}
+.wall .note{margin-top:28px;color:#555;font-size:14px}
+.wall .note a{color:var(--ink);border-bottom:1px solid currentColor}
+
+/* ---------- about ---------- */
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center}
+.about .pic{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:3/4}
+.about .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 78%}
+.about h2{font-size:clamp(40px,5vw,76px);line-height:.92;margin-bottom:28px}
+.about .lead{font-size:clamp(19px,1.7vw,23px);line-height:1.4;font-weight:500;max-width:40ch}
+.about .body{margin-top:18px;color:#444;max-width:60ch}
+.about .body p+p{margin-top:12px}
+.genres{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.genres li{background:var(--lite);color:var(--ink);border-radius:3px;padding:6px 14px;font-weight:700;font-size:14px}
+.tools{display:flex;flex-wrap:wrap;gap:20px;margin-top:26px;font-size:14px;font-weight:500}
+.tools button,.tools a{background:none;border:0;padding:0;font:inherit;color:var(--ink);border-bottom:2px solid var(--sky);cursor:pointer}
+
+/* ---------- booking ---------- */
+.book{background:#fff;color:var(--ink);position:relative;overflow:hidden}
+.book .btn{border-color:var(--ink);color:var(--ink);background:#fff}
+.book .btn.blk{background:var(--ink);color:#fff}
+.book h2{font-size:clamp(56px,9.5vw,170px);line-height:.88}
+.book p{margin-top:24px;font-size:18px;font-weight:500;max-width:44ch;color:#444}
+.mail{display:inline-block;margin-top:28px;font:500 clamp(24px,4.4vw,72px)/1.1 Unbounded,sans-serif;letter-spacing:-.04em;border-bottom:3px solid var(--ink);overflow-wrap:anywhere}
+.mail:hover{color:#1a659b;border-color:#1a659b}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+footer{background:#fff;color:#777;border-top:1px solid #e6e6e6;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:22px;padding-bottom:22px;font-size:13px}
+footer a:hover{color:var(--ink)}
+
+
+.book{position:relative;overflow:hidden}
+.book>*{position:relative;z-index:1}
+.book::before{content:"";position:absolute;z-index:0;inset:0;background:radial-gradient(ellipse 55% 48% at 100% 52%,#1a659b 0,rgba(26,101,155,.75) 25%,rgba(26,101,155,.3) 55%,rgba(26,101,155,0) 85%);pointer-events:none}
+
+
+/* ---------- one continuous page ---------- */
+body{background:#eef4f9}
+.hero{background:transparent}
+#shows{background:radial-gradient(ellipse 45% 55% at 0% 55%,rgba(26,101,155,.45) 0,rgba(26,101,155,.2) 40%,rgba(26,101,155,0) 78%)}
+#fotos{background:radial-gradient(ellipse 60% 46% at 62% 52%,rgba(26,101,155,.7) 0,rgba(26,101,155,.35) 40%,rgba(26,101,155,0) 78%),radial-gradient(ellipse 40% 32% at 16% 78%,rgba(26,101,155,.3) 0,rgba(26,101,155,.12) 40%,rgba(26,101,155,0) 78%)}
+#over{background:radial-gradient(ellipse 45% 60% at 12% 50%,rgba(26,101,155,.55) 0,rgba(26,101,155,.25) 40%,rgba(26,101,155,0) 78%)}
+.book{background:transparent}
+footer{background:transparent;border-top-color:rgba(16,40,68,.1)}
+.next{background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 30px -18px rgba(16,40,68,.35)}
+.genres li{background:rgba(255,255,255,.75)}
+.past li,.past li:first-child{border-color:rgba(16,40,68,.12)}
+.about .pic{border-radius:0;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 45%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 45%,#000 58%,transparent 100%)}
+.nav ul a{background:rgba(255,255,255,.85)}
+
+.next+.next{margin-top:12px}
+.noshow{padding:22px 4px;color:#555;font-size:17px}
+
+/* ---------- lightbox ---------- */
+.lb{position:fixed;inset:0;z-index:50;background:radial-gradient(ellipse 55% 60% at 50% 50%,rgba(26,101,155,.75) 0,rgba(26,101,155,.35) 45%,rgba(26,101,155,0) 80%),radial-gradient(ellipse 40% 40% at 88% 12%,rgba(26,101,155,.35) 0,rgba(26,101,155,0) 80%),radial-gradient(ellipse 40% 40% at 10% 90%,rgba(26,101,155,.3) 0,rgba(26,101,155,0) 80%),rgba(237,243,249,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);display:none;align-items:center;justify-content:center;padding:72px 90px 40px;opacity:0;transition:opacity .25s}
+.lb.on{display:flex;opacity:1}
+.lb:focus{outline:none}
+.lbf{margin:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-width:0}
+.lbf img{max-height:calc(100% - 34px);max-width:100%;object-fit:contain;border-radius:4px;box-shadow:0 30px 70px -20px rgba(16,40,68,.45)}
+.lbf figcaption{font:600 14px "Schibsted Grotesk",sans-serif;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.35)}
+.lb button{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:0;background:#fff;color:var(--ink);cursor:pointer;box-shadow:0 6px 20px -6px rgba(16,40,68,.35);transition:transform .2s,background .2s,color .2s}
+.lb button:hover{background:var(--ink);color:#fff;transform:scale(1.06)}
+.lb button svg{width:22px;height:22px}
+.lbx{position:absolute;top:16px;right:16px}
+.lbn{position:absolute;top:50%;margin-top:-26px}
+.lbp{left:20px}
+.lbnx{right:20px}
+@media(max-width:600px){.lb{padding:72px 12px 96px}.lbn{top:auto;bottom:24px;margin:0}.lbp{left:calc(50% - 64px)}.lbnx{right:calc(50% - 64px)}}
+
+/* ---------- responsive ---------- */
+@media(max-width:860px){
+ .nav ul li.h{display:none}
+ .art{grid-template-columns:minmax(0,1fr);height:auto;max-height:none;min-height:0}
+ .hpic{position:relative;order:-1;width:100%;height:74svh;min-height:460px}
+ .hpic.sky{position:absolute;top:0;left:0;right:0;bottom:auto}
+ .skyfill{bottom:auto;width:100%;height:74svh;min-height:460px;background:radial-gradient(ellipse 85% 80% at 100% 40%,#1a659b 0,#1a659b 50%,rgba(26,101,155,.5) 72%,rgba(26,101,155,0) 100%)}
+ .hpic img{right:0;left:auto;-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.2) 18%,rgba(0,0,0,.6) 36%,#000 58%),linear-gradient(0deg,transparent 0,rgba(0,0,0,.5) 12%,#000 28%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.2) 18%,rgba(0,0,0,.6) 36%,#000 58%),linear-gradient(0deg,transparent 0,rgba(0,0,0,.5) 12%,#000 28%)}
+ .left{padding-top:0}
+ .nav{position:absolute;top:0;left:0;right:0;padding:0 max(3vw,16px);z-index:3}
+ .mid{margin:28px 0 36px;max-width:none}
+ .name{font-size:29vw;order:-1;margin-top:-17vw}
+ .mid{order:0}
+ .hero{position:relative}
+ .about{grid-template-columns:minmax(0,1fr)}
+ .about .pic{aspect-ratio:4/5}
+ .book::before{background:radial-gradient(ellipse 70% 30% at 100% 82%,#1a659b 0,rgba(26,101,155,.6) 30%,rgba(26,101,155,0) 85%)}
+ .grid{flex-wrap:wrap;gap:18px 0;padding:10px 0 30px}
+ .grid .ph{width:44vw;margin:0 -6px}
+ .grid .ph:nth-child(3){order:-1;width:62vw}
+ }
+@media(max-width:600px){
+ .next{grid-template-columns:minmax(0,1fr)}
+ .next .btn{justify-self:start}
+ .btns .btn{flex:1 1 auto;justify-content:center}
+ .nav .tag{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.ph img{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="art">
+    <div class="left px">
+      <nav class="nav" aria-label="Menu">
+        <span class="tag">DJ · Zonhoven, BE</span>
+        <ul>
+          <li class="h"><a href="#shows">Shows</a></li>
+          <li class="h"><a href="#fotos">Foto's</a></li>
+          <li><a href="#over">Over</a></li>
+          <li><a href="#booking">Booking</a></li>
+        </ul>
+      </nav>
+      <div class="mid">
+        <p class="intro"><b>Tech house en deep tech</b> uit Zonhoven, Limburg. Al jaren achter de decks, met een scherp gevoel voor de dansvloer.</p>
+        <div class="btns">
+          <a class="btn blk" href="https://soundcloud.com/djleisik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z" fill="currentColor"/></svg>Luister op SoundCloud</a>
+          <a class="btn" href="mailto:dj.leisik@gmail.com">Boek Leisik</a>
+        </div>
+        <a class="stamp" href="#shows"><small><i class="dot"></i>Volgende show</small><span><b>16.12</b> After Blokparty, Genk</span></a>
+      </div>
+      <h1 class="name dela">Leisik</h1>
+    </div>
+    <div class="skyfill" aria-hidden="true"></div>
+    <figure class="hpic sky" aria-hidden="true"><img src="img/tower.jpg" alt=""></figure>
+    <figure class="hpic"><img src="img/cutout.webp" alt="Leisik met gekruiste armen onder een stalen schachtbok"></figure>
+  </div>
+</header>
+
+
+<section class="sec px" id="shows">
+  <div class="inner">
+  <div class="shead"><h2 class="dela">Shows</h2><span>Data verschijnen eerst op Instagram</span></div>
+  <div class="next">
+    <div class="d dela">16.12<small>woensdag · 21:00 – 22:00</small></div>
+    <div><h3>After Blokparty Winter Edition</h3><p>Garage 26, Genk</p></div>
+    <a class="btn blk" href="https://shop.weeztix.com/1dba8174-582e-11f1-8e27-d65b0659bc31" target="_blank" rel="noopener">Koop tickets ↗</a>
+  </div>
+  <ul class="past">
+    <li class="k" style="border:0;padding:0 4px">Eerder gespeeld</li>
+    <li>After Blokparty <span>Genk</span></li>
+    <li>SoiréeCité <span>Limburg</span></li>
+    <li>Genk On Stage <span>Genk</span></li>
+    <li>Aspination <span>Genk</span></li>
+  </ul>
+  </div>
+</section>
+
+<section class="sec px wall" id="fotos">
+  <div class="shead"><h2 class="dela">Foto's</h2><span>Klik om te vergroten</span></div>
+  <div class="grid">
+    <button class="ph" data-i="0"><img src="img/e-door.jpg" alt="Leisik voor een zwarte stalen poort" loading="lazy"></button>
+    <button class="ph" data-i="1"><img src="img/e-seated.jpg" alt="Leisik zittend in een machinehal" loading="lazy"></button>
+    <button class="ph" data-i="2"><img src="img/e-portrait.jpg" alt="Leisik lachend op een zwarte achtergrond" loading="lazy"></button>
+    <button class="ph" data-i="3"><img src="img/e-hood.jpg" alt="Leisik in een zwarte jas met kap" loading="lazy"></button>
+    <button class="ph" data-i="4"><img src="img/e-engine.jpg" alt="Leisik met pet en zonnebril in een machinehal" loading="lazy"></button>
+  </div>
+</section>
+
+<section class="sec px" id="over">
+  <div class="about">
+    <figure class="pic" style="margin:0"><img src="img/deck.jpg" alt="Leisik aan de mengtafel" loading="lazy"></figure>
+    <div>
+      <h2 class="dela">Over Leisik</h2>
+      <p class="lead">Dj Leisik is een DJ met jarenlange ervaring achter de decks en draait tech house, deep tech en house.</p>
+      <div class="body" id="bio">
+        <p>Zijn sterkste punt is zijn gevoel voor de dansvloer: hij leest de zaal en weet telkens welke track het verschil maakt. Achter de booth staat hij niet stil, hij gaat zelf volledig op in de muziek.</p>
+        <p>Hij stond al op SoiréeCité, Genk On Stage, Aspination en After Blokparty, en werkt in de studio aan zijn eigen producties.</p>
+      </div>
+      <ul class="genres"><li>Tech house</li><li>Deep tech</li><li>House</li><li>Afro house</li></ul>
+      <div class="tools"><button id="copy">Kopieer bio</button><a href="https://vi.be/platform/Leisik">VI.BE-profiel ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec px book" id="booking">
+  <h2 class="dela">Boek<br>Leisik</h2>
+  <p>Club, fuif, open air of jeugdhuis. Stuur de datum, de plaats en hoe lang de set mag duren.</p>
+  <a class="mail" href="mailto:dj.leisik@gmail.com">dj.leisik@gmail.com</a>
+  <div class="soc">
+    <a class="btn blk" href="https://www.instagram.com/djleisik/">Instagram ↗</a>
+    <a class="btn" href="https://soundcloud.com/djleisik">SoundCloud ↗</a>
+    <a class="btn" href="https://vi.be/platform/Leisik">VI.BE ↗</a>
+  </div>
+</section>
+
+<footer class="px"><span>© 2026 Leisik · Zonhoven</span><a href="#top">Terug naar boven ↑</a></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto" tabindex="-1">
+  <button class="lbx" id="close" aria-label="Sluiten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button class="lbn lbp" id="prev" aria-label="Vorige foto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <figure class="lbf"><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure>
+  <button class="lbn lbnx" id="next" aria-label="Volgende foto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</div>
+  <img id="lbi" alt="">
+</div>
+
+<script>
+{
+const btns=[...document.querySelectorAll('.grid .ph')];
+
+const imgs=btns.map(b=>b.querySelector('img'));
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi');let cur=0;
+const lbc=document.getElementById('lbc');
+const show=i=>{cur=(i+imgs.length)%imgs.length;lbi.src=imgs[cur].src;lbi.alt=imgs[cur].alt;lbc.textContent=`${cur+1} / ${imgs.length}`};
+let tx=null;lb.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));tx=null});
+btns.forEach((b,i)=>b.addEventListener('click',()=>{show(i);lb.classList.add('on');lb.focus()}));
+const close=()=>lb.classList.remove('on');
+document.getElementById('close').addEventListener('click',close);
+document.getElementById('prev').addEventListener('click',()=>show(cur-1));
+document.getElementById('next').addEventListener('click',()=>show(cur+1));
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('lbf'))close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+const c=document.getElementById('copy');
+c.addEventListener('click',()=>{const t=[document.querySelector('.about .lead'),...document.querySelectorAll('#bio p')].map(p=>p.textContent).join('\n\n');const done=m=>{c.textContent=m;setTimeout(()=>c.textContent='Kopieer bio',1600)};try{navigator.clipboard.writeText(t).then(()=>done('Gekopieerd'),()=>done('Selecteer de tekst'))}catch(e){done('Selecteer de tekst')}});
+}
+</script>
+</body>
+</html>
